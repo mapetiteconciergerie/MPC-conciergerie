@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ma Petite Conciergerie Marrakech</title>
+<style>
+  :root{
+    --navy:#1f2340;
+    --text:#2d2d2d;
+    --light:#ffffff;
+  }
+
+  *{box-sizing:border-box}
+
+  body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    color:var(--text);
+    background:#fff;
+  }
+
+  .hero{
+    background:
+      linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.25)),
+      url('photo.jpg') center/cover no-repeat;
+    padding:100px 20px 80px;
+    text-align:center;
+    color:white;
+  }
+
+  .hero img{
+    height:320px;
+    width:auto;
+    max-width:90%;
+    filter:contrast(1.8) brightness(0.4);
+  }
+
+  .hero h1{
+    margin:22px 0 18px;
+    font-size:clamp(2rem, 5vw, 4rem);
+    line-height:1.05;
+    color:white;
+  }
+
+  .hero p{
+    max-width:850px;
+    margin:0 auto;
+    font-size:1.08rem;
+    line-height:1.7;
+    color:white;
+    text-align:justify;
+  }
+
+  .container{
+    max-width:1000px;
+    margin:0 auto;
+    padding:45px 20px;
+  }
+
+  h2{
+    color:var(--navy);
+    margin:0 0 14px;
+    font-size:clamp(1.7rem, 4vw, 2.4rem);
+  }
+
+  p{
+    text-align:justify;
+    line-height:1.7;
+    margin:0 0 16px;
+  }
+
+  .highlight{
+    background:#faf8f4;
+    border-left:4px solid #b88a72;
+    border-radius:14px;
+    padding:22px;
+    margin-top:20px;
+  }
+
+  .services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:22px;
+    margin-top:26px;
+  }
+
+  .card{
+    border:1px solid #ece6db;
+    border-radius:18px;
+    padding:22px;
+    background:#fff;
+    box-shadow:0 8px 24px rgba(0,0,0,.04);
+  }
+
+  .card h3{
+    margin:0 0 10px;
+    color:var(--navy);
+  }
+
+  .contact-box{
+    background:var(--navy);
+    color:white;
+    border-radius:24px;
+    padding:32px 24px;
+    text-align:center;
+    margin-top:10px;
+  }
+
+  .contact-box h2{
+    color:white;
+    margin-top:0;
+  }
+
+  .contact-box p{
+    color:white;
+    text-align:center;
+    margin-bottom:12px;
+  }
+
+  .contact-box a{
+    color:white;
+    text-decoration:none;
+    font-weight:700;
+  }
+
+  footer{
+    padding:26px 20px 40px;
+    text-align:center;
+    color:#666;
+    font-size:.95rem;
+  }
+
+  @media (max-width: 700px){
+    .hero{
+      padding:70px 16px 55px;
+    }
+    .hero img{
+      height:220px;
+    }
+    .hero p, p{
+      text-align:left;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <section class="hero">
+    <img src="logo_site.jpg" alt="Logo Ma Petite Conciergerie Marrakech">
+    <h1>Votre conciergerie marrakchie, à taille humaine</h1>
+    <p>
+      Ma Petite Conciergerie Marrakech propose une gestion rigoureuse, réactive et soignée pour les propriétaires qui veulent confier leur bien à une structure impliquée. En tant qu’entreprise à taille humaine, notre approche est simple : proximité, communication, confiance et attention au détail.
+    </p>
+  </section>
+
+  <main class="container">
+    <h2>Notre histoire</h2>
+
+    <p>
+      Marrakech est une ville que nous aimons profondément. Depuis plusieurs années, nous y venons régulièrement, et au fil du temps, nous avons appris à comprendre ses codes, ses exigences et les attentes réelles des propriétaires et des voyageurs.
+    </p>
+
+    <p>
+      Cette année, nous avons fait le choix de nous y installer. Créer Ma Petite Conciergerie Marrakech est né d’un constat simple : beaucoup de propriétaires recherchent une gestion sérieuse, mais se retrouvent souvent face à des grandes structures, parfois impersonnelles, où le suivi manque et où les biens sont traités de manière standardisée.
+    </p>
+
+    <p>
+      Nous souhaitons donc proposer une approche différente. Une conciergerie à taille humaine, familiale, de proximité, où chaque logement est considéré avec attention et rigueur.
+    </p>
+
+    <p>
+      En tant que structure familiale, notre objectif est de rendre chaque logement unique, sans multiplier les biens en gestion : être présents, disponibles, réactifs et impliqués à chaque étape.
+    </p>
+
+    <div class="highlight">
+      <strong>Notre engagement :</strong>
+      <p>
+        Votre bien n’est pas anodin. C’est un lieu que vous avez choisi, aménagé avec soin, et que vous confiez. C’est pour cela que nous proposons une gestion de proximité, comme si c’était le nôtre.
+      </p>
+      <p>
+        Présence sur place, communication claire, suivi rigoureux : nous privilégions une gestion efficace, soignée et fiable.
+      </p>
+      <p>
+        Nous veillons à la bonne tenue du bien, à la qualité de l’accueil des voyageurs, et à chaque détail qui fait la différence.
+      </p>
+      <p>
+        Notre ambition est de vous apporter de la tranquillité, tout en valorisant votre bien et en construisant une relation de confiance dans la durée.
+      </p>
+    </div>
+
+    <section style="margin-top:50px;">
+      <h2>Des services clairs et utiles</h2>
+      <p>
+        Nous allons à l’essentiel : un service clé en main, une organisation rigoureuse, et un suivi clair pour vous aider à valoriser votre bien sans stress.
+      </p>
+
+      <div class="services">
+        <div class="card">
+          <h3>Gestion locative</h3>
+          <p>Gestion de la location courte durée, coordination générale, suivi des réservations et bon déroulement des séjours.</p>
+        </div>
+
+        <div class="card">
+          <h3>Accueil &amp; intendance</h3>
+          <p>Accueil et départ des voyageurs, coordination du ménage, du linge et vérification globale de la qualité du logement.</p>
+        </div>
+
+        <div class="card">
+          <h3>Suivi du bien</h3>
+          <p>Maintenance, suivi technique et état des lieux professionnel à l’entrée comme à la sortie.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="contact-box">
+      <h2>Parlons de votre bien</h2>
+      <p>Un échange simple suffit pour voir si notre accompagnement correspond à vos besoins.</p>
+      <p><a href="https://wa.me/212776415308" target="_blank">+212 776 415 308</a></p>
+      <p><a href="https://wa.me/212776415308" target="_blank">Écrire directement sur WhatsApp</a></p>
+    </div>
+  </main>
+
+  <footer>
+    Ma Petite Conciergerie Marrakech — Services immobiliers &amp; touristiques
+  </footer>
+</body>
+</html>
